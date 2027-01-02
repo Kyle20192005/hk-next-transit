@@ -1,0 +1,45 @@
+{
+ "counts": {
+  "ctb": {
+   "routes": 395,
+   "variants": 882,
+   "stops": 2593,
+   "withSchedule": 849,
+   "withLine": 848,
+   "withFare": 849
+  },
+  "kmb": {
+   "routes": 694,
+   "variants": 1415,
+   "stops": 5979,
+   "withSchedule": 1213,
+   "withLine": 1306,
+   "withFare": 1213
+  },
+  "nlb": {
+   "routes": 39,
+   "variants": 97,
+   "stops": 332,
+   "withSchedule": 91,
+   "withLine": 91,
+   "withFare": 93
+  },
+  "mtrb": {
+   "routes": 27,
+   "variants": 58,
+   "stops": 719,
+   "withSchedule": 54,
+   "withLine": 32,
+   "withFare": 58
+  },
+  "gmb": {
+   "routes": 573,
+   "variants": 1167,
+   "stops": 4796,
+   "withSchedule": 1167,
+   "withLine": 1128,
+   "withFare": 1165
+  },
+  "allStops": 14168
+ }
+}
